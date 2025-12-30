@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_RISCV_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_RISCV" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="37648600fs"></ZoomStartTime>
+      <ZoomEndTime time="71448601fs"></ZoomEndTime>
+      <Cursor1Time time="59749000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="234"></NameColumnWidth>
+      <ValueColumnWidth column_width="100"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="20" />
+   <wvobject fp_name="/tb_RISCV/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/ALUResult" type="array">
+      <obj_property name="ElementShortName">ALUResult[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ALUResult[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/PC" type="array">
+      <obj_property name="ElementShortName">PC[31:0]</obj_property>
+      <obj_property name="ObjectShortName">PC[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/Instr" type="array">
+      <obj_property name="ElementShortName">Instr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Instr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/ForwardA" type="array">
+      <obj_property name="ElementShortName">ForwardA[1:0]</obj_property>
+      <obj_property name="ObjectShortName">ForwardA[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/ForwardB" type="array">
+      <obj_property name="ElementShortName">ForwardB[1:0]</obj_property>
+      <obj_property name="ObjectShortName">ForwardB[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/IF_ID_PC" type="array">
+      <obj_property name="ElementShortName">IF_ID_PC[31:0]</obj_property>
+      <obj_property name="ObjectShortName">IF_ID_PC[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/ID_EX_PC" type="array">
+      <obj_property name="ElementShortName">ID_EX_PC[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ID_EX_PC[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/ID_EX_RegR1" type="array">
+      <obj_property name="ElementShortName">ID_EX_RegR1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ID_EX_RegR1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/ID_EX_RegR2" type="array">
+      <obj_property name="ElementShortName">ID_EX_RegR2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ID_EX_RegR2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/ID_EX_Imm" type="array">
+      <obj_property name="ElementShortName">ID_EX_Imm[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ID_EX_Imm[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/MEM_WB_ReadData" type="array">
+      <obj_property name="ElementShortName">MEM_WB_ReadData[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MEM_WB_ReadData[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/MEM_WB_ALURes" type="array">
+      <obj_property name="ElementShortName">MEM_WB_ALURes[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MEM_WB_ALURes[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/ReadData_Mem" type="array">
+      <obj_property name="ElementShortName">ReadData_Mem[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ReadData_Mem[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/hd/Branch" type="logic">
+      <obj_property name="ElementShortName">Branch</obj_property>
+      <obj_property name="ObjectShortName">Branch</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/hd/Flush" type="logic">
+      <obj_property name="ElementShortName">Flush</obj_property>
+      <obj_property name="ObjectShortName">Flush</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/ctrl/RegWrite" type="logic">
+      <obj_property name="ElementShortName">RegWrite</obj_property>
+      <obj_property name="ObjectShortName">RegWrite</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/ctrl/MemWrite" type="logic">
+      <obj_property name="ElementShortName">MemWrite</obj_property>
+      <obj_property name="ObjectShortName">MemWrite</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_RISCV/uut/Stall_Ctrl" type="logic">
+      <obj_property name="ElementShortName">Stall_Ctrl</obj_property>
+      <obj_property name="ObjectShortName">Stall_Ctrl</obj_property>
+   </wvobject>
+</wave_config>
